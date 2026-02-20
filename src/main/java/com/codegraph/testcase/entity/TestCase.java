@@ -28,6 +28,4 @@ public class TestCase {
     private String expectedOutput;
 
     private Boolean sample = false;
-
-    // Getters & Setters
 }
